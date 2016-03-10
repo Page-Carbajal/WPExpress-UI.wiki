@@ -4,7 +4,7 @@ WPExpress\UI is a standalone extension for [WPExpress](https://github.com/Page-C
 
 There are several instances when using WPExpress\UI is ideal. We use it to generate HTML fields for our **Metaboxes** and **Settings Pages**. 
 
-Hoever, you can also take advantage of its painless **Twig** and **Mustache** implementations. 
+However, you can also take advantage of its painless **Twig** and **Mustache** implementations. 
 
 ##Contents
 
